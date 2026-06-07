@@ -7,6 +7,7 @@ This project uses Mixed-Integer Linear Programming (MILP) to determine optimal p
 The model maximizes total profit while satisfying minimum order requirements, supplier production limits, and working capital restrictions.
 
 In addition to generating an optimal production plan, the model uses LP relaxation and shadow price analysis to quantify the economic impact of production and procurement constraints.
+
 ---
 
 ## Business Problem
