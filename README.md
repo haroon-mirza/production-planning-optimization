@@ -81,15 +81,15 @@ After solving the integer model, an LP relaxation was used to extract shadow pri
 
 ### Top Profit-Contributing SKUs
 
-![Top Profit Drivers](assets/portfolio_top_profit.png)
+![Top Profit Drivers](portfolio_top_profit.png)
 
 ### Constraint Economics
 
-![Economic Impact](assets/executive_economic_impact.png)
+![Economic Impact](executive_economic_impact.png)
 
 ### Production Efficiency Analysis
 
-![Efficiency Scatter](assets/portfolio_efficiency_scatter.png)
+![Efficiency Scatter](portfolio_efficiency_scatter.png)
 
 ---
 
