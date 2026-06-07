@@ -78,31 +78,25 @@ After solving the integer model, an LP relaxation was used to extract shadow pri
 
 ---
 
-## Example Visualizations
+## Visualizations
 
 ### Top Profit-Contributing SKUs
 
 ![Top Profit Drivers](portfolio_top_profit.png)
 
+Highlights the products contributing the largest share of total optimized profit, helping identify where production capacity generates the highest financial return.
+
 ### Constraint Economics
 
 ![Economic Impact](executive_economic_impact.png)
+
+Uses shadow prices from the LP relaxation to quantify the financial impact of production and procurement constraints, identifying bottlenecks and potentially costly business requirements.
 
 ### Production Efficiency Analysis
 
 ![Efficiency Scatter](portfolio_efficiency_scatter.png)
 
----
-
-## Future Improvements
-
-Potential extensions include:
-
-* Demand forecasting
-* Multi-period production planning
-* Inventory optimization
-* Scenario and sensitivity analysis
-* Database-backed data pipelines
+Compares profitability and production decisions across SKUs to identify high-value products and operational trade-offs.
 
 ---
 
